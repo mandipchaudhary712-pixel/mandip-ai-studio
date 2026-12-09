@@ -1,1 +1,72 @@
 
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MANDIP AI STUDIO</title>
+<style>
+body {
+  background: #090914;
+  color: white;
+  font-family: Arial;
+  padding: 20px;
+}
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #19192e;
+  border-radius: 20px;
+}
+h1 {
+  color: #a78bfa;
+  text-align: center;
+}
+textarea, select {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  background: #25253c;
+  color: white;
+  border-radius: 10px;
+}
+textarea { height: 120px; }
+button {
+  width: 100%;
+  padding: 15px;
+  background: #7c3aed;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>✨ MANDIP AI STUDIO</h1>
+<p>Turn your imagination into AI videos!</p>
+
+<h3>Describe your video</h3>
+<textarea id="prompt" placeholder="Write your video idea..."></textarea>
+
+<h3>Choose video style</h3>
+<select id="style">
+<option>3D Cartoon Animation</option>
+<option>Realistic Cinematic</option>
+</select>
+
+<button onclick="generate()">Generate AI Video 🎬</button>
+<p id="status">Ready to create!</p>
+
+<script>
+function generate() {
+  const prompt = document.getElementById("prompt").value;
+  document.getElementById("status").innerText =
+    prompt.trim() ? "AI connection will be added next!" : "Enter a prompt!";
+}
+</script>
+</div>
+</body>
+</html>
